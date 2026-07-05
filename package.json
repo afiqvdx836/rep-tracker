@@ -4,9 +4,19 @@
   "main": "index.js",
   "dependencies": {
     "expo": "~57.0.2",
+    "expo-dev-client": "~57.0.5",
+    "expo-file-system": "~57.0.0",
+    "expo-sensors": "~57.0.1",
     "expo-status-bar": "~57.0.0",
     "react": "19.2.3",
-    "react-native": "0.86.0"
+    "react-native": "0.86.0",
+    "react-native-fast-tflite": "^3.0.1",
+    "react-native-nitro-image": "^0.15.1",
+    "react-native-nitro-modules": "^0.36.1",
+    "react-native-reanimated": "4.5.0",
+    "react-native-vision-camera": "^4.7.3",
+    "react-native-worklets-core": "^1.6.3",
+    "vision-camera-resize-plugin": "^3.2.0"
   },
   "scripts": {
     "start": "expo start",
@@ -14,5 +24,8 @@
     "ios": "expo start --ios",
     "web": "expo start --web"
   },
-  "private": true
+  "private": true,
+  "devDependencies": {
+    "babel-preset-expo": "^57.0.1"
+  }
 }
